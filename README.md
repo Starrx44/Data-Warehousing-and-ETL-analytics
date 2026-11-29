@@ -146,6 +146,3 @@ WHERE TABLE_SCHEMA IN ('bronze', 'silver', 'gold');
 - **Tests/**: Data quality validation checks
 
 
-
-**CREATED BY OMPRAKASH MOHANTY**  
-**NIT ROURKELA**
